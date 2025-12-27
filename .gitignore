@@ -1,0 +1,18 @@
+# Create .gitignore
+cat > .gitignore << 'EOF'
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.log
+data/*.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+EOF
